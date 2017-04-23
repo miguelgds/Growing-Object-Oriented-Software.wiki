@@ -4,3 +4,8 @@
 * **Test aceptación**: Prueba que cumple con los requisitos de la funcionalidad que se quiere implementar. Un sistema se considera desplegable cuando todos los tests de aceptación son correctos.
 
 ![](https://github.com/miguelgds/Growing-Object-Oriented-Software/blob/master/testAceptacion.png)
+
+* **Niveles de Testing**:
+1. Aceptación: ¿Todo el sistema funciona?
+2. Integración: ¿Nuestro código funciona contra el código que no podemos cambiar?
+3. Unidad: ¿Nuestros objetos hacen lo correcto, son convenientes para trabajar? 
