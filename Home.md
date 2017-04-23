@@ -6,6 +6,6 @@
 ![](https://github.com/miguelgds/Growing-Object-Oriented-Software/blob/master/testAceptacion.png)
 
 * **Niveles de Testing**:
-1. Aceptación: ¿Todo el sistema funciona?
-2. Integración: ¿Nuestro código funciona contra el código que no podemos cambiar?
-3. Unidad: ¿Nuestros objetos hacen lo correcto, son convenientes para trabajar? 
+  *  **Aceptación**: ¿Todo el sistema funciona?
+  * **Integración**: ¿Nuestro código funciona contra el código que no podemos cambiar?
+  * **Unidad**: ¿Nuestros objetos hacen lo correcto, son convenientes para trabajar? 
